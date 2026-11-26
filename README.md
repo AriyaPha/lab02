@@ -33,11 +33,3 @@ return : void()
 -setFanSpeed(int speed)
 input : speed (innt)
 return : void()
-
--getTotalPurifiers()
-inputs : none
-return : totalPurifiers (int)
-
--getMostPopularModel()
-inputs : none
-return : mostPopularModel (String)
